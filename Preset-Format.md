@@ -1,8 +1,14 @@
 -static
+
   audio file
+
   vector paths per element
+
   colours
+
 -dynamic
+
+json example:
 
     {
         graphics: {
