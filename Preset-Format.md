@@ -1,15 +1,19 @@
--static
+## Formats doctrines 
+* easy to exchange between servers and clients
+* vector graphics
+* pixel tiles
+* mp3 audio
+* binary data in separate files/location (absolute and/or relative)
+* storage for logic
+### Static Contents
+*   audio file
+*   vector paths per element
+*   colours
 
-  audio file
+### Dynamic Contents
+Exchangeable programmatic logic will be stored here, such as audio-reactive behaviors, particle systems. A library of possibilities has to be develop step by step.
 
-  vector paths per element
-
-  colours
-
--dynamic
-
-json example:
-
+## JSON example
     {
         graphics: {
             elements:[
