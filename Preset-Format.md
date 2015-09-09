@@ -5,6 +5,7 @@
 * mp3 audio
 * binary data in separate files/location (absolute and/or relative)
 * storage for logic
+
 ### Static Contents
 *   audio file
 *   vector paths per element
