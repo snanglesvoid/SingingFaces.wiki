@@ -1,7 +1,6 @@
 #Software Architecture
 
-
-### Client
+## Client
 
     class recorder {
         start()
@@ -39,13 +38,15 @@
         deleteOnServer
     } 
 
-### Server
+***
 
-#### API
+## Server
+
+### API
 * /user -> post = create / get = by slug / delete / update
 * /user/face/?
 * /face -> post = create / get = by slug / delete / update
 
-#### Models
-  User
-  Face
+### Models
+* User
+* Face
