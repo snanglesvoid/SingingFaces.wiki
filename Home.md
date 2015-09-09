@@ -5,39 +5,39 @@ App
 ---
 
 class recorder {
-   start
-   stop
-   reset
-   save
-   cancel
+ start
+ stop
+ reset
+ save
+ cancel
 }
 
 class player {
-   playback
-   setSpeed
+ playback
+ setSpeed
 }
 
 class face {
-   paint
-   touchReact
-   audioReact
-   sensorReact
+ paint
+ touchReact
+ audioReact
+ sensorReact
 }
 
 class faceEditor {
-   elements[n]
-   jsonParse
-   save
-   delete
+ elements[n]
+ jsonParse
+ save
+ delete
 }
 
 class webClient {
-   saveFace
-   syncToServer
-   deleteFace
-   makeUser
-   loadFace
-   deleteOnServer
+ saveFace
+ syncToServer
+ deleteFace
+ makeUser
+ loadFace
+ deleteOnServer
 } 
 
 
