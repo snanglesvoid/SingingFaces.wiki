@@ -47,5 +47,5 @@ Welcome to the SingingFaces wiki!
 * /face -> post = create / get = by slug / delete / update
 
 #### Models
-  user
-  face
+  User
+  Face
