@@ -1,89 +1,51 @@
 Welcome to the SingingFaces wiki!
 
 
-App
----
+### Client
 
-class recorder {
+    class recorder {
+        start()
+        stop()
+        reset()
+        save()
+        cancel()
+    }
 
- start
+    class player {
+        playback
+        setSpeed
+    }
 
- stop
+    class face {
+        paint
+        touchReact
+        audioReact
+        sensorReact
+    }
 
- reset
+    class faceEditor {
+        elements[n]
+        jsonParse
+        save
+        delete
+    }
 
- save
+    class webClient {
+        saveFace
+        syncToServer
+        deleteFace
+        makeUser
+        loadFace
+        deleteOnServer
+    } 
 
- cancel
+### Server
 
-}
+#### API
+* /user -> post = create / get = by slug / delete / update
+* /user/face/?
+* /face -> post = create / get = by slug / delete / update
 
-
-class player {
-
- playback
-
- setSpeed
-
-}
-
-
-class face {
-
- paint
-
- touchReact
-
- audioReact
-
- sensorReact
-
-}
-
-
-class faceEditor {
-
- elements[n]
-
- jsonParse
-
- save
-
- delete
-
-}
-
-
-class webClient {
-
- saveFace
-
- syncToServer
-
- deleteFace
-
- makeUser
-
- loadFace
-
- deleteOnServer
-
-} 
-
-
-
-Server
-----------------
-api
- 
-  /user -> post = create / get = by slug / delete / update
-
-  /user/face/?
-
-  /face -> post = create / get = by slug / delete / update
-
-models
-
+#### Models
   user
-
   face
