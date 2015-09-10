@@ -29,7 +29,7 @@
         delete
     }
 
-    class webClient {
+    class webClient { (http://learn.juce.com/doc/classInterprocessConnection.php)
         saveFace
         syncToServer
         deleteFace
