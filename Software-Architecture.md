@@ -47,12 +47,14 @@
 * /getUser/:user
 * /saveUser/:user
 * /deleteUser/:user
+
 #### Faces
 * /getFaces/:user?
 * /createFace
 * /getFace/:face
 * /saveFace/:face
 * /deleteFace/:face
+
 #### Favorites
 * /getFavorites
 * /addFavorite
