@@ -43,9 +43,19 @@
 ## Server
 
 ### API
-* /user -> post = create / get = by slug / delete / update
-* /user/face/?
-* /face -> post = create / get = by slug / delete / update
+#### User
+* /getUser/:user
+* /saveUser/:user
+* /deleteUser/:user
+#### Faces
+* /getFaces/:user?
+* /createFace
+* /getFace/:face
+* /saveFace/:face
+* /deleteFace/:face
+#### Favorites
+* /getFavorites
+* /addFavorite
 
 ### Models
 * User
