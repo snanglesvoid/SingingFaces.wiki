@@ -23,4 +23,4 @@ Straight line that uses waveform to be distorted of the origin in y position. Ri
 
 ## Following Eyeball
 #### Abstract
-Camera input and gyro-scope affect where the pupils inside the eyeball look. Supposed to have a "being watched mood"
+Dots that move a little bit.
