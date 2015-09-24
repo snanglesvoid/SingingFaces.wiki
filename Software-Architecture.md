@@ -55,10 +55,6 @@
 * /saveFace/:face
 * /deleteFace/:face
 
-#### Favorites
-* /getFavorites
-* /addFavorite
-
 ### Models
 * User
 * Face
