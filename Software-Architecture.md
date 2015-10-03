@@ -1,5 +1,9 @@
 #Software Architecture
 
+Using: http://www.raywenderlich.com/109706/firebase-tutorial-getting-started
+
+FIREBASE FRAMEWORK now.. makes live easier.
+
 ## Client
 
     class recorder {
